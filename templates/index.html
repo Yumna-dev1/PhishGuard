@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard | Cybersecurity Scanner</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <canvas id="networkBackground"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🛡️ PhishGuard</h2>
+        <span>CYBERSECURITY PROTECTION</span>
+    </nav>
+
+
+    <!-- Main Scanner -->
+    <main>
+
+        <h1>Think Before You Click.</h1>
+
+        <p>
+            Protect yourself from phishing attacks.
+            Scan suspicious URLs before visiting them.
+        </p>
+
+        <div class="scanner">
+
+            <h3>Website Security Scanner</h3>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Paste a website URL here..."
+            >
+
+            <button id="scanButton" onclick="scanURL()">
+    <span id="buttonText">Scan Website</span>
+    <span id="buttonLoader" class="button-loader"></span>
+</button>
+
+<div id="scanAnimation" class="scan-animation">
+    <div class="scan-line"></div>
+    <p>Analysing website security...</p>
+</div>
+
+            <div id="result"></div>
+
+        </div>
+
+
+        <!-- Security Dashboard -->
+        <section class="dashboard">
+
+            <h2>Security Dashboard</h2>
+
+            <p>Your website scanning overview</p>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h3 id="totalScans">0</h3>
+                    <p>Total Scans</p>
+                </div>
+
+                <div class="dashboard-card low-card">
+                    <h3 id="lowScans">0</h3>
+                    <p>Low Risk</p>
+                </div>
+
+                <div class="dashboard-card medium-card">
+                    <h3 id="mediumScans">0</h3>
+                    <p>Medium Risk</p>
+                </div>
+
+                <div class="dashboard-card high-card">
+                    <h3 id="highScans">0</h3>
+                    <p>High Risk</p>
+                </div>
+
+            </div>
+
+
+            <!-- Risk Distribution -->
+            <h3 class="chart-heading">Risk Distribution</h3>
+
+            <div class="risk-chart">
+
+                <div id="lowBar" class="chart-bar low-bar"></div>
+
+                <div id="mediumBar" class="chart-bar medium-bar"></div>
+
+                <div id="highBar" class="chart-bar high-bar"></div>
+
+            </div>
+            <!-- Live Security Activity -->
+<div class="activity-section">
+    <h3>Live Security Activity</h3>
+    <p>Recent scanner events</p>
+
+    <div id="activityFeed">
+        <div class="activity-item">
+            <span class="activity-dot"></span>
+            <span>PhishGuard monitoring is active.</span>
+        </div>
+    </div>
+</div>
+
+            <div id="chartLabels"></div>
+
+            <button onclick="loadDashboard()">
+                Refresh Dashboard
+            </button>
+
+        </section>
+
+
+        <!-- Scan History -->
+        <section class="history-section">
+
+            <h2>Recent Scan History</h2>
+
+            <p>Your previously scanned websites</p>
+
+            <div id="history">
+                Loading scan history...
+            </div>
+
+        </section>
+
+
+        <p class="note">
+            Stay alert. Stay protected.
+        </p>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+    <script src="{{ url_for('static', filename='background.js') }}"></script>
+
+</body>
+</html>

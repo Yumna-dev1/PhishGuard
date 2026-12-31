@@ -1,0 +1,1053 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 8%;
+    background: #111c30;
+}
+
+nav span {
+    color: #20c997;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+main {
+    text-align: center;
+    margin: 100px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+main p {
+    color: #aab5c5;
+    margin-bottom: 35px;
+}
+
+.scanner {
+    background: #162238;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.scanner h3 {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #34445e;
+    background: #0b1120;
+    color: white;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #20c997;
+    color: #07111e;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #15a77c;
+}
+
+.note {
+    margin-top: 35px;
+}
+
+/* SCAN RESULTS */
+
+#result {
+    margin-top: 30px;
+    text-align: left;
+    color: white;
+}
+
+.result-card {
+    background: #101b2e;
+    border: 1px solid #34445e;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.result-card h3 {
+    margin-bottom: 15px;
+}
+
+.risk-score {
+    font-size: 38px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.risk-high {
+    color: #ff5c5c;
+}
+
+.risk-medium {
+    color: #ffbd59;
+}
+
+.risk-low {
+    color: #20c997;
+}
+
+.score-bar {
+    height: 10px;
+    background: #29364a;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.score-fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.result-card ul {
+    padding-left: 20px;
+    line-height: 2;
+    color: #c1ccda;
+}
+
+.result-card .disclaimer {
+    font-size: 12px;
+    color: #8493a8;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* VirusTotal Results Styling */
+
+.virustotal-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.vt-stat {
+    background: #0b1120;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #34445e;
+    text-align: center;
+}
+
+.vt-stat h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.vt-stat p {
+    color: #aab5c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+.vt-malicious h2 {
+    color: #ff5c5c;
+}
+
+.vt-suspicious h2 {
+    color: #ffb347;
+}
+
+.vt-harmless h2 {
+    color: #20c997;
+}
+
+.vt-undetected h2 {
+    color: #8da2c0;
+}
+
+.vt-warning {
+    margin-top: 20px;
+    padding: 12px;
+    background: #202b40;
+    border-radius: 8px;
+    color: #aab5c5;
+    font-size: 12px;
+}
+
+/* Scan History */
+
+.history-section {
+    background: #162238;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 700px;
+    margin: 35px auto;
+    text-align: left;
+}
+
+.history-section h2 {
+    margin-bottom: 10px;
+}
+
+.history-section > p {
+    color: #aab5c5;
+    margin-bottom: 20px;
+}
+
+.history-item {
+    background: #0b1120;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #34445e;
+    overflow-wrap: anywhere;
+}
+
+.history-item p {
+    margin: 7px 0;
+    color: #aab5c5;
+    font-size: 13px;
+}
+
+.history-item strong {
+    color: white;
+}
+
+.history-low {
+    color: #20c997 !important;
+}
+
+.history-medium {
+    color: #ffb347 !important;
+}
+
+.history-high {
+    color: #ff5c5c !important;
+}
+
+/* ==========================
+   PHISHGUARD DASHBOARD
+========================== */
+
+.dashboard {
+    background: #162238;
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.dashboard h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.dashboard > p {
+    color: #aab5c5;
+    margin-bottom: 30px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.dashboard-card {
+    background: #0b1120;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #34445e;
+}
+
+.dashboard-card h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.dashboard-card p {
+    color: #aab5c5;
+    font-size: 14px;
+}
+
+.low-card h3 {
+    color: #20c997;
+}
+
+.medium-card h3 {
+    color: #ffb347;
+}
+
+.high-card h3 {
+    color: #ff5c5c;
+}
+
+/* Risk Distribution */
+
+.chart-heading {
+    margin-bottom: 20px;
+}
+
+.risk-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.chart-bar {
+    height: 15px;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.low-bar {
+    background: #20c997;
+}
+
+.medium-bar {
+    background: #ffb347;
+}
+
+.high-bar {
+    background: #ff5c5c;
+}
+
+#chartLabels {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.chart-label {
+    color: #aab5c5;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.dashboard button {
+    margin-top: 10px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .dashboard {
+        padding: 20px;
+        margin: 25px 15px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .dashboard-card {
+        padding: 18px 10px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 25px;
+    }
+
+}
+
+/* ==================================
+   PHISHGUARD ANIMATED CYBER BACKGROUND
+================================== */
+
+body {
+    background-color: #07111e;
+    background-image:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(32, 201, 151, 0.10),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 70%,
+            rgba(0, 145, 255, 0.09),
+            transparent 45%
+        );
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+}
+
+/* Animated canvas */
+
+#networkBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Keep website content above background */
+
+body > nav,
+body > main {
+    position: relative;
+    z-index: 1;
+}
+
+/* Navigation */
+
+nav {
+    background: rgba(11, 23, 40, 0.75);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(32, 201, 151, 0.15);
+    position: relative;
+    z-index: 2;
+}
+
+/* Glass effect for main sections */
+
+.scanner,
+.dashboard,
+.history-section,
+.result-card {
+    background: rgba(17, 34, 56, 0.78);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(100, 220, 200, 0.15);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.22);
+}
+
+/* Glowing headings */
+
+main h1 {
+    color: #f4fbff;
+    text-shadow: 0 0 30px rgba(32, 201, 151, 0.18);
+}
+
+main h1::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: #20c997;
+    margin: 18px auto;
+    border-radius: 5px;
+    box-shadow: 0 0 15px #20c997;
+}
+
+/* Scanner input */
+
+input {
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #20c997;
+    box-shadow: 0 0 15px rgba(32, 201, 151, 0.2);
+}
+
+/* Buttons */
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(32, 201, 151, 0.25);
+}
+
+/* Dashboard cards */
+
+.dashboard-card,
+.history-item,
+.vt-stat {
+    background: rgba(5, 15, 29, 0.75);
+    border: 1px solid rgba(100, 220, 200, 0.12);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.dashboard-card:hover,
+.history-item:hover,
+.vt-stat:hover {
+    transform: translateY(-4px);
+    border-color: rgba(32, 201, 151, 0.5);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =====================================
+   PHISHGUARD - PREMIUM HOMEPAGE DESIGN
+===================================== */
+
+/* Main layout */
+
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 85px auto 50px;
+    padding: 20px;
+}
+
+/* Hero section */
+
+main > h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+main > p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Scanner panel */
+
+.scanner {
+    max-width: 720px;
+    margin: 55px auto;
+    padding: 45px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.scanner h3 {
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.scanner input {
+    height: 58px;
+    font-size: 15px;
+    padding: 0 20px;
+}
+
+.scanner button {
+    width: 100%;
+    height: 52px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* Dashboard */
+
+.dashboard {
+    max-width: 900px;
+    margin: 65px auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.dashboard h2,
+.history-section h2 {
+    font-size: 27px;
+    letter-spacing: -0.5px;
+}
+
+.dashboard-cards {
+    margin-top: 30px;
+}
+
+.dashboard-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+}
+
+.dashboard-card h3 {
+    font-size: 38px;
+}
+
+/* History */
+
+.history-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.history-item {
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Result panels */
+
+.result-card {
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.result-card h3 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+nav {
+    padding: 22px 7%;
+}
+
+nav h2 {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+nav span {
+    font-weight: 600;
+}
+
+/* Footer text */
+
+.note {
+    color: #20c997 !important;
+    letter-spacing: 1px;
+    font-size: 13px !important;
+    text-transform: uppercase;
+    margin-top: 55px !important;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    main {
+        margin-top: 55px;
+        padding: 10px;
+    }
+
+    .scanner,
+    .dashboard,
+    .history-section {
+        padding: 22px;
+        margin: 30px auto;
+    }
+
+    nav {
+        padding: 18px 5%;
+    }
+
+    nav span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}
+/* Scanning button */
+#scanButton {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+#scanButton:disabled {
+    opacity: 0.75;
+    cursor: wait;
+    transform: none;
+}
+
+/* Button loading spinner */
+.button-loader {
+    display: none;
+    width: 17px;
+    height: 17px;
+    border: 2px solid rgba(7, 17, 30, 0.3);
+    border-top-color: #07111e;
+    border-radius: 50%;
+    animation: buttonSpin 0.7s linear infinite;
+}
+
+#scanButton.scanning .button-loader {
+    display: inline-block;
+}
+
+@keyframes buttonSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Scanning animation */
+.scan-animation {
+    display: none;
+    position: relative;
+    height: 85px;
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: rgba(3, 15, 27, 0.8);
+    border: 1px solid rgba(32, 201, 151, 0.2);
+}
+
+.scan-animation.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scan-animation p {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    color: #20c997;
+    font-size: 13px;
+    letter-spacing: 1px;
+    animation: scanText 1.5s ease-in-out infinite;
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #20c997;
+    box-shadow: 0 0 15px #20c997, 0 0 30px #20c997;
+    animation: scanMove 1.5s linear infinite;
+}
+
+@keyframes scanMove {
+    0% { top: 0; }
+    100% { top: 100%; }
+}
+
+@keyframes scanText {
+    50% { opacity: 0.5; }
+}
+
+/* Smooth result appearance */
+#result {
+    animation: resultAppear 0.5s ease;
+}
+
+@keyframes resultAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scan-line,
+    .button-loader,
+    .scan-animation p {
+        animation: none;
+    }
+}
+
+/* CIRCULAR RISK METER */
+
+.risk-meter {
+    position: relative;
+    width: 190px;
+    height: 190px;
+    margin: 30px auto;
+}
+
+.risk-meter svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.meter-track,
+.meter-progress {
+    fill: none;
+    stroke-width: 9;
+}
+
+.meter-track {
+    stroke: rgba(255, 255, 255, 0.08);
+}
+
+.meter-progress {
+    stroke: #20c997;
+    stroke-linecap: round;
+    stroke-dasharray: 427.26;
+    stroke-dashoffset: 427.26;
+    animation: meterFill 1.5s ease-out forwards;
+    filter: drop-shadow(0 0 7px currentColor);
+    color: #20c997;
+    stroke: currentColor;
+}
+
+.risk-meter.risk-medium .meter-progress {
+    color: #ffb84d;
+}
+
+.risk-meter.risk-high .meter-progress {
+    color: #ff5263;
+}
+
+.meter-progress {
+    --score: 0;
+}
+
+@keyframes meterFill {
+    to {
+        stroke-dashoffset: calc(427.26 - (427.26 * var(--score) / 100));
+    }
+}
+
+.meter-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.meter-number {
+    font-size: 43px;
+    font-weight: bold;
+    color: white;
+}
+
+.meter-total {
+    font-size: 14px;
+    color: #aab5c5;
+    margin-top: 18px;
+}
+
+.meter-risk {
+    text-align: center;
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+.meter-caption {
+    text-align: center;
+    color: #aab5c5;
+    font-size: 13px;
+    margin: 10px 0 25px;
+}
+
+.meter-risk.risk-low {
+    color: #20c997;
+}
+
+.meter-risk.risk-medium {
+    color: #ffb84d;
+}
+
+.meter-risk.risk-high {
+    color: #ff5263;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .meter-progress {
+        animation: none;
+        stroke-dashoffset: calc(427.26 - (427.26 * var(--score) / 100));
+    }
+}
+
+/* PREMIUM VIRUSTOTAL PANEL */
+
+.result-card h3 {
+    color: #eafcf7;
+    letter-spacing: 0.3px;
+}
+
+.virustotal-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.vt-stat {
+    padding: 22px 10px;
+    border-radius: 14px;
+    text-align: center;
+    background: rgba(3, 15, 29, 0.85);
+}
+
+.vt-stat h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.vt-stat p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.vt-malicious h2 {
+    color: #ff5263;
+}
+
+.vt-suspicious h2 {
+    color: #ffb84d;
+}
+
+.vt-harmless h2 {
+    color: #20c997;
+}
+
+.vt-undetected h2 {
+    color: #8da4bd;
+}
+
+.vt-warning {
+    padding: 15px;
+    border-left: 3px solid #ffb84d;
+    background: rgba(255, 184, 77, 0.08);
+    color: #c4d2df;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .virustotal-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.download-button {
+    width: 100%;
+    margin-top: 20px;
+    background: transparent;
+    color: #20c997;
+    border: 1px solid #20c997;
+    transition: 0.3s ease;
+}
+
+.download-button:hover {
+    background: #20c997;
+    color: #07111e;
+    box-shadow: 0 0 20px rgba(32, 201, 151, 0.3);
+}
+/* LIVE SECURITY ACTIVITY FEED */
+
+.activity-section {
+    margin-top: 35px;
+    padding: 25px;
+    text-align: left;
+    border-radius: 15px;
+    background: rgba(3, 15, 29, 0.65);
+    border: 1px solid rgba(32, 201, 151, 0.15);
+}
+
+.activity-section h3 {
+    color: #20c997;
+    margin-bottom: 8px;
+}
+
+.activity-section > p {
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-top: 10px;
+    border-radius: 9px;
+    background: rgba(32, 201, 151, 0.05);
+    color: #d5e6e5;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    animation: activityAppear 0.4s ease;
+}
+
+.activity-dot {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #20c997;
+    box-shadow: 0 0 10px #20c997;
+}
+
+@keyframes activityAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* REPORT ACTION BUTTONS */
+
+.report-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.report-actions button {
+    flex: 1;
+    margin-top: 0;
+}
+
+.copy-button {
+    background: rgba(32, 201, 151, 0.10);
+    color: #20c997;
+    border: 1px solid #20c997;
+}
+
+.copy-button:hover {
+    background: #20c997;
+    color: #07111e;
+}
+
+@media (max-width: 500px) {
+    .report-actions {
+        flex-direction: column;
+    }
+}

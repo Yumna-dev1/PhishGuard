@@ -107,6 +107,17 @@ Open your browser:
 http://127.0.0.1:5000
 ```
 
+## Screenshots
+
+### Homepage
+![PhishGuard Homepage](screenshots/homepage.png)
+
+### Scan Results
+![URL Scan Results](screenshots/scan-results.png)
+
+### Security Dashboard
+![Security Dashboard](screenshots/dashboard.png)
+
 ## 🔍 How It Works
 
 1. The user enters a website URL.

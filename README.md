@@ -117,7 +117,6 @@ http://127.0.0.1:5000
 
 ### Security Dashboard
 ![Security Dashboard](screenshots/dashboard.png)
-
 ## 🔍 How It Works
 
 1. The user enters a website URL.
